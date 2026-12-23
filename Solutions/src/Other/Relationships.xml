@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_ourfile" />
+  <EntityRelationship Name="business_unit_ya_ourphoto" />
+  <EntityRelationship Name="FileAttachment_ya_OurFile_ya_File" />
+  <EntityRelationship Name="lk_ya_ourfile_createdby" />
+  <EntityRelationship Name="lk_ya_ourfile_modifiedby" />
+  <EntityRelationship Name="lk_ya_ourphoto_createdby" />
+  <EntityRelationship Name="lk_ya_ourphoto_modifiedby" />
+  <EntityRelationship Name="owner_ya_ourfile" />
+  <EntityRelationship Name="owner_ya_ourphoto" />
+  <EntityRelationship Name="team_ya_ourfile" />
+  <EntityRelationship Name="team_ya_ourphoto" />
+  <EntityRelationship Name="user_ya_ourfile" />
+  <EntityRelationship Name="user_ya_ourphoto" />
+</EntityRelationships>
